@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WORLD FOOTBALL — ADMIN</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <a class="brand" href="index.html">WORLD <span>FOOTBALL</span></a>
+  <a class="admin-link" href="index.html">САЙТ ↗</a>
+</header>
+
+<main class="container admin-container">
+
+  <div class="hero">
+    <div class="eyebrow">CONTROL PANEL</div>
+    <h1>ADMIN PANEL</h1>
+    <p>УПРАВЛЕНИЕ ТУРНИРАМИ</p>
+  </div>
+
+  <section class="admin-section">
+    <h2>01 / ДОБАВЛЕНИЕ КОМАНД</h2>
+
+    <label>Группа</label>
+    <select id="teamGroup">
+      <option value="A1">Группа А1</option>
+      <option value="A2">Группа А2</option>
+      <option value="B1">Группа Б1</option>
+      <option value="B2">Группа Б2</option>
+      <option value="V1">Группа В1</option>
+      <option value="V2">Группа В2</option>
+    </select>
+
+    <label>Название команды</label>
+    <input id="teamName" placeholder="Например, FC Madrid">
+
+    <label>Ссылка на логотип</label>
+    <input id="teamLogo" placeholder="https://...">
+
+    <button class="primary-btn" id="addTeam">ДОБАВИТЬ КОМАНДУ +</button>
+
+    <div id="teamList" class="admin-list"></div>
+  </section>
+
+  <section class="admin-section">
+    <h2>02 / ГЕНЕРАЦИЯ РАСПИСАНИЯ</h2>
+
+    <label>Группа</label>
+    <select id="scheduleGroup">
+      <option value="A1">Группа А1</option>
+      <option value="A2">Группа А2</option>
+      <option value="B1">Группа Б1</option>
+      <option value="B2">Группа Б2</option>
+      <option value="V1">Группа В1</option>
+      <option value="V2">Группа В2</option>
+    </select>
+
+    <label>Дата первого тура</label>
+    <input type="date" id="startDate">
+
+    <label>Промежуток между турами (дней)</label>
+    <input type="number" id="interval" min="1" value="7">
+
+    <label>Время начала матчей</label>
+    <input type="time" id="matchTime" value="18:00">
+
+    <button class="primary-btn" id="generateSchedule">
+      СОЗДАТЬ РАСПИСАНИЕ ↗
+    </button>
+
+    <p class="hint">
+      Каждый участник сыграет с каждым один раз.
+      Для нечётного количества команд в каждом туре
+      одна команда будет пропускать матч.
+    </p>
+  </section>
+
+  <section class="admin-section">
+    <h2>03 / РЕЗУЛЬТАТЫ МАТЧЕЙ</h2>
+    <label>Группа</label>
+    <select id="resultGroup">
+      <option value="A1">Группа А1</option>
+      <option value="A2">Группа А2</option>
+      <option value="B1">Группа Б1</option>
+      <option value="B2">Группа Б2</option>
+      <option value="V1">Группа В1</option>
+      <option value="V2">Группа В2</option>
+    </select>
+
+    <div id="resultList" class="admin-list"></div>
+  </section>
+
+  <section class="admin-section">
+    <h2>04 / ДАННЫЕ САЙТА</h2>
+    <p class="hint">
+      Скачай JSON после изменений и замени им файл
+      data/teams.json в репозитории GitHub.
+    </p>
+
+    <button class="primary-btn" id="exportData">СКАЧАТЬ JSON ↓</button>
+
+    <label>Загрузить сохранённые данные</label>
+    <input type="file" id="importData" accept=".json">
+
+    <button class="danger-btn" id="resetData">СБРОСИТЬ ЛОКАЛЬНЫЕ ДАННЫЕ</button>
+  </section>
+
+</main>
+
+<footer>WORLD FOOTBALL <span>ADMINISTRATION</span></footer>
+
+<script src="js/admin.js"></script>
+</body>
+</html>
