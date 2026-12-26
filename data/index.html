@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WORLD FOOTBALL</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <a class="brand" href="index.html">WORLD <span>FOOTBALL</span></a>
+  <a class="admin-link" href="admin.html">ADMIN ↗</a>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <div class="eyebrow">INTERNATIONAL FOOTBALL SYSTEM</div>
+    <h1 id="leagueTitle">WORLD TEAM</h1>
+    <p id="leagueSubtitle">THE HIGHEST DIVISION</p>
+  </section>
+
+  <nav class="league-nav">
+    <button class="league-btn active" data-league="team">WORLD TEAM</button>
+    <button class="league-btn" data-league="challenge">WORLD CHALLENGE</button>
+    <button class="league-btn" data-league="development">WORLD DEVELOPMENT</button>
+  </nav>
+
+  <section class="section">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">COMPETITION</div>
+        <h2>ГРУППЫ</h2>
+      </div>
+    </div>
+
+    <div class="group-nav" id="groupNav"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">CURRENT SEASON</div>
+        <h2>ТУРНИРНАЯ ТАБЛИЦА</h2>
+      </div>
+      <button class="export-btn" id="saveImage">↓ PNG</button>
+    </div>
+
+    <div class="table-wrap" id="tableCapture">
+      <div class="table-title">
+        <span id="tableLeague">WORLD TEAM</span>
+        <span id="tableGroup">GROUP A1</span>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th class="team-column">КОМАНДА</th>
+            <th>И</th>
+            <th>В</th>
+            <th>Н</th>
+            <th>П</th>
+            <th>МЯЧИ</th>
+            <th>О</th>
+          </tr>
+        </thead>
+        <tbody id="standings"></tbody>
+      </table>
+      <div class="table-footer">WORLD FOOTBALL · OFFICIAL COMPETITION</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">MATCH CENTER</div>
+        <h2>РАСПИСАНИЕ</h2>
+      </div>
+    </div>
+
+    <div id="matches"></div>
+  </section>
+
+</main>
+
+<footer>
+  WORLD FOOTBALL <span>© 2026</span>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
